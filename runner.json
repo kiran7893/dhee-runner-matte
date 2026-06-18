@@ -1,0 +1,15 @@
+{
+  "tool": "comfy.matte",
+  "version": "0.1.0",
+  "engineCompat": ">=0.1.0",
+  "credentials": [],
+  "displayName": "Comfy Matte (SAM 3 concept segmentation)",
+  "description": "Concept-prompted segmentation matte via native SAM 3. Input image + text concept → the product on a clean white background (real pixels) plus a binary mask. Extracts a product for downstream model-compositing or real-pixel overlay.",
+  "entry": "dist/index.js",
+  "permissions": {
+    "network": ["<comfy-endpoint-host>"],
+    "filesystem": "project",
+    "subprocess": false,
+    "env": ["COMFY_MODE", "COMFYUI_BASE_URL", "ENDPOINT_self_local"]
+  }
+}

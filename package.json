@@ -1,5 +1,5 @@
 {
-  "name": "dhee-runner-matte",
+  "name": "@dhee_ai/runner-matte",
   "version": "0.1.0",
   "description": "SAM 3 concept-segmentation matte runner — extract a product (on white) + mask from an image, for compositing.",
   "type": "module",
@@ -17,5 +17,6 @@
   "files": ["dist", "runner.json", "LICENSE", "README.md"],
   "engines": {
     "node": ">=20.0.0"
-  }
+  },
+  "publishConfig": { "access": "public" }
 }

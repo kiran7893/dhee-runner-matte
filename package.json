@@ -17,5 +17,13 @@
   "files": ["dist", "runner.json", "LICENSE", "README.md"],
   "engines": {
     "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dheeai/dhee-runner-matte.git"
+  },
+  "homepage": "https://github.com/dheeai/dhee-runner-matte#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
